@@ -1,0 +1,9 @@
+{
+    "name": "MachineCosts",
+    "display_name": "Machine costs",
+    "description": "Adds machine running, setup and maintenance cost and energy cost to a work order's production cost, from the machine time and meter readings OpenMES already records.",
+    "version": "0.1.0",
+    "author": "Feaer User",
+    "provider": "Modules\\MachineCosts\\Providers\\MachineCostsServiceProvider",
+    "requires_core": ">=0.29.0"
+}
