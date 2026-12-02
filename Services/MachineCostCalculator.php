@@ -227,10 +227,10 @@ class MachineCostCalculator
     private function description(array $line): string
     {
         $label = match ($line['kind']) {
-            self::RUNNING => __('Running'),
-            self::SETUP => __('Setup'),
-            self::MAINTENANCE => __('Maintenance'),
-            self::ENERGY => __('Energy'),
+            self::RUNNING => __('Machine running'),
+            self::SETUP => __('Machine setup'),
+            self::MAINTENANCE => __('Machine maintenance'),
+            self::ENERGY => __('Machine energy'),
         };
 
         return __(':label · :workstation: :quantity :unit × :rate', [

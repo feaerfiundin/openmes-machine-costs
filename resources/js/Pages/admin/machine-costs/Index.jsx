@@ -59,9 +59,9 @@ export default function MachineCostsIndex({ workstations, autoApply, energyTag, 
                                 <thead>
                                     <tr className="text-left text-om-muted">
                                         <th className="py-2 pr-3">{__('Workstation')}</th>
-                                        <th className="w-32 py-2 pr-3 text-right">{__('Running')}</th>
-                                        <th className="w-32 py-2 pr-3 text-right">{__('Setup')}</th>
-                                        <th className="w-32 py-2 text-right">{__('Maintenance')}</th>
+                                        <th className="w-32 py-2 pr-3 text-right">{__('Rate: running')}</th>
+                                        <th className="w-32 py-2 pr-3 text-right">{__('Rate: setup')}</th>
+                                        <th className="w-32 py-2 text-right">{__('Rate: maintenance')}</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -90,7 +90,7 @@ export default function MachineCostsIndex({ workstations, autoApply, energyTag, 
                     </section>
 
                     <section className="rounded-lg border border-om-line bg-om-surface p-5">
-                        <h2 className="font-medium text-om-ink">{__('Energy')}</h2>
+                        <h2 className="font-medium text-om-ink">{__('Energy of the machines')}</h2>
                         <p className="mt-1 text-[13px] text-om-muted">
                             {__('The consumption of a step is the difference between the readings of a cumulative kWh meter at its end and at its start. The meter must reach OpenMES as a telemetry tag of the machine connection.')}
                         </p>

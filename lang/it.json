@@ -2,10 +2,6 @@
     "The tag name may only contain letters, numbers and underscores.": "Il nome del tag può contenere solo lettere, numeri e trattini bassi.",
     "Machine cost settings saved.": "Impostazioni dei costi macchina salvate.",
     ":count work order recalculated.|:count work orders recalculated.": ":count ordine di lavoro ricalcolato.|:count ordini di lavoro ricalcolati.",
-    "Running": "Funzionamento",
-    "Setup": "Attrezzaggio",
-    "Maintenance": "Manutenzione",
-    "Energy": "Energia",
     ":label · :workstation: :quantity :unit × :rate": ":label · :workstation: :quantity :unit × :rate",
     "Recalculate completed orders from which date? (YYYY-MM-DD, empty = all)": "Ricalcolare gli ordini completati da quale data? (AAAA-MM-GG, vuoto = tutti)",
     "Machine costs": "Costi macchina",
@@ -20,5 +16,13 @@
     "Book the costs when a work order is completed": "Registra i costi al completamento dell'ordine di lavoro",
     "The costs are replaced, not added, every time an order is completed again. Editing one of these additional costs by hand is overwritten by the next calculation.": "I costi vengono sostituiti, non sommati, a ogni nuovo completamento dell'ordine. La modifica a mano di uno di questi costi aggiuntivi viene sovrascritta dal calcolo successivo.",
     "Recalculate completed orders": "Ricalcola gli ordini completati",
-    "Save": "Salva"
+    "Save": "Salva",
+    "Machine running": "Funzionamento macchina",
+    "Machine setup": "Attrezzaggio macchina",
+    "Machine maintenance": "Manutenzione macchina",
+    "Machine energy": "Energia macchina",
+    "Rate: running": "Funzionamento",
+    "Rate: setup": "Attrezzaggio",
+    "Rate: maintenance": "Manutenzione",
+    "Energy of the machines": "Energia delle macchine"
 }

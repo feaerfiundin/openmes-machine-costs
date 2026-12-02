@@ -2,10 +2,6 @@
     "The tag name may only contain letters, numbers and underscores.": "Nazwa tagu może zawierać tylko litery, cyfry i podkreślenia.",
     "Machine cost settings saved.": "Zapisano ustawienia kosztów maszyn.",
     ":count work order recalculated.|:count work orders recalculated.": ":count zlecenie przeliczone.|:count zlecenia przeliczone.|:count zleceń przeliczonych.",
-    "Running": "Praca",
-    "Setup": "Przezbrojenie",
-    "Maintenance": "Konserwacja",
-    "Energy": "Energia",
     ":label · :workstation: :quantity :unit × :rate": ":label · :workstation: :quantity :unit × :rate",
     "Recalculate completed orders from which date? (YYYY-MM-DD, empty = all)": "Przeliczyć zakończone zlecenia od jakiej daty? (RRRR-MM-DD, puste = wszystkie)",
     "Machine costs": "Koszty maszyn",
@@ -20,5 +16,13 @@
     "Book the costs when a work order is completed": "Księguj koszty po zakończeniu zlecenia",
     "The costs are replaced, not added, every time an order is completed again. Editing one of these additional costs by hand is overwritten by the next calculation.": "Koszty są zastępowane, a nie dodawane, przy każdym ponownym zakończeniu zlecenia. Ręczna zmiana takiego kosztu dodatkowego zostanie nadpisana przy następnym przeliczeniu.",
     "Recalculate completed orders": "Przelicz zakończone zlecenia",
-    "Save": "Zapisz"
+    "Save": "Zapisz",
+    "Machine running": "Praca maszyny",
+    "Machine setup": "Przezbrojenie maszyny",
+    "Machine maintenance": "Konserwacja maszyny",
+    "Machine energy": "Energia maszyny",
+    "Rate: running": "Praca",
+    "Rate: setup": "Przezbrojenie",
+    "Rate: maintenance": "Konserwacja",
+    "Energy of the machines": "Energia maszyn"
 }

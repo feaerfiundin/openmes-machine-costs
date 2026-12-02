@@ -2,10 +2,6 @@
     "The tag name may only contain letters, numbers and underscores.": "The tag name may only contain letters, numbers and underscores.",
     "Machine cost settings saved.": "Machine cost settings saved.",
     ":count work order recalculated.|:count work orders recalculated.": ":count work order recalculated.|:count work orders recalculated.",
-    "Running": "Running",
-    "Setup": "Setup",
-    "Maintenance": "Maintenance",
-    "Energy": "Energy",
     ":label · :workstation: :quantity :unit × :rate": ":label · :workstation: :quantity :unit × :rate",
     "Recalculate completed orders from which date? (YYYY-MM-DD, empty = all)": "Recalculate completed orders from which date? (YYYY-MM-DD, empty = all)",
     "Machine costs": "Machine costs",
@@ -20,5 +16,13 @@
     "Book the costs when a work order is completed": "Book the costs when a work order is completed",
     "The costs are replaced, not added, every time an order is completed again. Editing one of these additional costs by hand is overwritten by the next calculation.": "The costs are replaced, not added, every time an order is completed again. Editing one of these additional costs by hand is overwritten by the next calculation.",
     "Recalculate completed orders": "Recalculate completed orders",
-    "Save": "Save"
+    "Save": "Save",
+    "Machine running": "Machine running",
+    "Machine setup": "Machine setup",
+    "Machine maintenance": "Machine maintenance",
+    "Machine energy": "Machine energy",
+    "Rate: running": "Rate: running",
+    "Rate: setup": "Rate: setup",
+    "Rate: maintenance": "Rate: maintenance",
+    "Energy of the machines": "Energy of the machines"
 }
